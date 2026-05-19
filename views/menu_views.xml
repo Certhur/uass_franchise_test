@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- MENÚ PRINCIPAL -->
+    <menuitem
+        id="menu_uass_root"
+        name="UASS Test"
+        sequence="1"
+    />
+
+    <!-- MENÚ SEDES -->
+    <menuitem
+        id="menu_uass_franchise"
+        name="Sedes"
+        parent="menu_uass_root"
+        action="action_uass_franchise"
+        sequence="1"
+    />
+
+    <!-- MENÚ CARRERAS -->
+    <menuitem
+        id="menu_uass_course"
+        name="Carreras"
+        parent="menu_uass_root"
+        action="action_uass_course"
+        sequence="2"
+    />
+
+    <!-- MENÚ ESTUDIANTES -->
+    <menuitem
+        id="menu_uass_student"
+        name="Estudiantes"
+        parent="menu_uass_root"
+        action="action_uass_student"
+        sequence="3"
+    />
+
+</odoo>

@@ -1,13 +1,13 @@
 from odoo import http
 from odoo.http import request
+#import json en caso de querer retornar JSON
 
 
 class UassStudentController(http.Controller):
 
     @http.route(
         '/uass/test/students',
-        type='json',
-        auth='public',
+        type='json',#'http' en caso de querer retornar JSON
         methods=['GET'],
         csrf=False
     )
@@ -34,3 +34,11 @@ class UassStudentController(http.Controller):
             })
 
         return data
+
+        #Prueba realizada JSON
+        #return request.make_response(
+        #    json.dumps(data),
+        #    headers=[
+        #        ('Content-Type', 'application/json')
+        #    ]
+        #)
